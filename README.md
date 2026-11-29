@@ -12,11 +12,21 @@ the main Pastaboard repo under [`modules/`](https://github.com/rigatoni534/Pasta
 
 ## Modules
 
+All of these are **verified**: made by Pastaboard's developer, so they install without the typed confirmation.
+
 | Module | What it does |
 |---|---|
-| Share Pastaboard | Adds a toolbar button that types a short message about Pastaboard and a download link. |
-| Styler | Restyle every part of the keyboard from settings: colors, shapes, borders, fonts, spacing, press animation, toolbar, popups and individual keys. |
-| Styler Advanced | Style the keyboard with Kotlin-style code (parsed, never run), including custom press animations and per-key styles. |
+| Share Pastaboard | A toolbar button that types a short message about Pastaboard and a download link. |
+| Styler | Restyle every part of the keyboard from settings, down to individual keys. |
+| Styler Advanced | Style the keyboard with Kotlin-style code (parsed, never run). |
+| Text Expander | Shortcuts that expand when you finish the word: brb → be right back. |
+| Date & Time | Toolbar buttons that type today's date or the time. |
+| Case Converter | Cycle text through lowercase, UPPERCASE and Title Case. |
+| Calculator | Type a sum, tap a button, get the answer. |
+| Word Counter | Count words and characters. |
+| Kaomoji | Type a kaomoji like (◕‿◕) in the mood you pick. |
+| Fancy Text | 𝐁𝐨𝐥𝐝, 𝘪𝘵𝘢𝘭𝘪𝘤, 𝓼𝓬𝓻𝓲𝓹𝓽 and other Unicode styles that work anywhere. |
+| Define | Look up a word's meaning (uses the internet). |
 
 ## Format
 
@@ -52,6 +62,12 @@ the main Pastaboard repo under [`modules/`](https://github.com/rigatoni534/Pasta
 - **supports** is the range of Pastaboard versions the module works with (`max` empty = no limit),
   and **api** is the module API version it was built for.
 - **actions** and **settings** are declared here so the app can show them without running module code.
+  Settings of type `section` start a new group on the module's settings page.
+- **permissions** lists what the module may do (`toolbar`, `typeText`, `readText`, `readTyping`,
+  `clipboard`, `internet`, `style`, `keyboard`). Users can turn each one off.
+- **versions** lists every published version (newest first), so users can update or pick an older one.
+- **verified** is only trusted for modules in this official repo. Modules elsewhere need the user to
+  type `confirmPhrase` (default: `install <name>`) before installing.
   Setting types: `toggle`, `text`, `choice` (with `options`), `color`, `slider` (`min`, `max`, `step`, `unit`),
   `font`, `code`, and `section` (a heading).
 
