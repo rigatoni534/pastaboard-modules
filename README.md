@@ -15,6 +15,8 @@ the main Pastaboard repo under [`modules/`](https://github.com/rigatoni534/Pasta
 | Module | What it does |
 |---|---|
 | Share Pastaboard | Adds a toolbar button that types a short message about Pastaboard and a download link. |
+| Styler | Restyle every part of the keyboard from settings: colors, shapes, borders, fonts, spacing, press animation, toolbar, popups and individual keys. |
+| Styler Advanced | Style the keyboard with Kotlin-style code (parsed, never run), including custom press animations and per-key styles. |
 
 ## Format
 
@@ -50,7 +52,8 @@ the main Pastaboard repo under [`modules/`](https://github.com/rigatoni534/Pasta
 - **supports** is the range of Pastaboard versions the module works with (`max` empty = no limit),
   and **api** is the module API version it was built for.
 - **actions** and **settings** are declared here so the app can show them without running module code.
-  Setting types: `toggle`, `text`, `choice` (with `options`).
+  Setting types: `toggle`, `text`, `choice` (with `options`), `color`, `slider` (`min`, `max`, `step`, `unit`),
+  `font`, `code`, and `section` (a heading).
 
 ## Hosting your own repo
 
